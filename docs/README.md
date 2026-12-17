@@ -15,4 +15,8 @@
 
 - [构建说明](BUILD.md)：JDK / Gradle / AGP / SDK 版本、build.cmd 用法、两变体差异、产物路径与 release 资产 sha256 校验坑。
 
+## 发布说明
+
+- [1.0.0](release-notes/1.0.0.md)：首版 Release Notes —— 模板底座、DemoScreen 示例页与业务占位符化。
+
 ---
